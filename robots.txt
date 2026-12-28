@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asafeconecta3-cloud.github.io/custofrotanovembro/sitemap.xml
